@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Quiz Live B2B – Evento Formativo 16 Febbraio | GO4SEA</title>
+    <title>Quiz Live B2B – Via della Seta & Caucaso | GO4SEA</title>
     <!-- Google Fonts: Montserrat & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,13 +21,13 @@
                         sans: ['Plus Jakarta Sans', 'sans-serif'],
                     },
                     colors: {
-                        obsidian: '#061412',
-                        celticGreen: '#10B981',
-                        deepEmerald: '#064E3B',
-                        royalNavy: '#0F2557',
-                        crimson: '#C8102E',
+                        obsidian: '#06121E',
+                        lapis: '#0D2B4E',
+                        samarkandBlue: '#1D63B8',
                         turquoise: '#009FB7',
                         amberGold: '#F59E0B',
+                        pomegranate: '#C81E32',
+                        emerald: '#10B981',
                     }
                 }
             }
@@ -37,45 +37,45 @@
         html, body {
             margin: 0;
             padding: 0;
-            background-color: #061412;
+            background-color: #06121E;
             color: #FFFFFF;
             font-family: 'Plus Jakarta Sans', sans-serif;
             overflow-x: hidden;
             -webkit-tap-highlight-color: transparent;
         }
 
-        /* UK & Ireland Emerald Highlands & Royal Navy Atmospheric Background */
-        .uk-ireland-bg {
+        /* Silk Road & Caucasus Atmospheric Background */
+        .silkroad-bg {
             position: fixed;
             inset: 0;
             z-index: 0;
             background:
-                radial-gradient(circle at 16% 12%, rgba(16, 185, 129, 0.32) 0%, transparent 48%),
-                radial-gradient(circle at 86% 16%, rgba(15, 37, 87, 0.55) 0%, transparent 48%),
-                radial-gradient(circle at 82% 85%, rgba(200, 16, 46, 0.25) 0%, transparent 50%),
-                radial-gradient(circle at 20% 85%, rgba(0, 159, 183, 0.22) 0%, transparent 48%),
-                linear-gradient(160deg, #061412 0%, #09261E 48%, #0A1938 100%);
+                radial-gradient(circle at 18% 12%, rgba(29, 99, 184, 0.36) 0%, transparent 48%),
+                radial-gradient(circle at 84% 16%, rgba(0, 159, 183, 0.30) 0%, transparent 46%),
+                radial-gradient(circle at 80% 85%, rgba(200, 30, 50, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 20% 85%, rgba(245, 158, 11, 0.22) 0%, transparent 48%),
+                linear-gradient(160deg, #06121E 0%, #0D2B4E 48%, #07192C 100%);
             pointer-events: none;
         }
 
-        /* Subtle Celtic & Tartan Grid Overlay */
-        .celtic-pattern {
+        /* Subtle Samarkand Tile Geometry */
+        .silkroad-pattern {
             position: fixed;
             inset: 0;
             z-index: 0;
-            opacity: 0.055;
+            opacity: 0.06;
             background-image:
-                linear-gradient(to right, rgba(255,255,255,0.35) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255,255,255,0.35) 1px, transparent 1px);
-            background-size: 44px 44px;
+                radial-gradient(circle at 24px 24px, #F59E0B 2px, transparent 2.5px),
+                radial-gradient(circle at 0px 0px, #009FB7 2px, transparent 2.5px);
+            background-size: 48px 48px;
             pointer-events: none;
         }
 
         .glass-card {
-            background: rgba(8, 26, 23, 0.78);
+            background: rgba(9, 25, 45, 0.78);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            border: 1px solid rgba(16, 185, 129, 0.28);
+            border: 1px solid rgba(56, 189, 248, 0.28);
             box-shadow: 0 18px 44px rgba(0, 0, 0, 0.56);
         }
 
@@ -85,8 +85,8 @@
         }
 
         .answer-btn:hover:not(:disabled) {
-            border-color: rgba(16, 185, 129, 0.85);
-            background: rgba(16, 185, 129, 0.20);
+            border-color: rgba(245, 158, 11, 0.85);
+            background: rgba(29, 99, 184, 0.26);
             transform: translateY(-2px);
         }
 
@@ -96,13 +96,13 @@
 
         .answer-btn.correct {
             border-color: #10B981 !important;
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.38), rgba(5, 150, 105, 0.24)) !important;
-            box-shadow: 0 0 24px rgba(16, 185, 129, 0.45);
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.34), rgba(5, 150, 105, 0.22)) !important;
+            box-shadow: 0 0 24px rgba(16, 185, 129, 0.42);
         }
 
         .answer-btn.wrong {
             border-color: #EF4444 !important;
-            background: linear-gradient(135deg, rgba(239, 68, 68, 0.32), rgba(185, 28, 28, 0.22)) !important;
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0.30), rgba(185, 28, 28, 0.20)) !important;
         }
 
         .answer-btn.dimmed {
@@ -130,7 +130,7 @@
         .eq-bar {
             width: 3px;
             border-radius: 999px;
-            background-color: #10B981;
+            background-color: #F59E0B;
             transition: height 0.2s ease;
         }
         .eq-playing .eq-bar:nth-child(1) { animation: eqBounce 0.7s ease-in-out infinite alternate; }
@@ -165,17 +165,17 @@
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between relative selection:bg-celticGreen selection:text-obsidian">
+<body class="min-h-screen flex flex-col justify-between relative selection:bg-amberGold selection:text-obsidian">
 
     <!-- Background Layers -->
-    <div class="uk-ireland-bg"></div>
-    <div class="celtic-pattern"></div>
+    <div class="silkroad-bg"></div>
+    <div class="silkroad-pattern"></div>
 
     <!-- Main Container -->
     <div class="relative z-10 w-full max-w-2xl mx-auto min-h-screen flex flex-col justify-between px-4 sm:px-6 pt-4 pb-8">
 
         <!-- Header with Primary GO4SEA Logo (Transparent, No Background) & Audio / Podio Controls -->
-        <header class="flex items-center justify-between gap-2 pb-3 border-b border-emerald-400/20 select-none">
+        <header class="flex items-center justify-between gap-2 pb-3 border-b border-sky-400/20 select-none">
             <div class="flex items-center">
                 <!-- Primary GO4SEA Logo (Transparent Background) -->
                 <svg class="h-12 sm:h-14 w-auto" viewBox="0 0 330 92" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GO4SEA con chi sogna di viaggiare">
@@ -185,13 +185,13 @@
             </div>
 
             <div class="flex items-center gap-2 shrink-0">
-                <!-- Celtic Instrumental Music Toggle -->
+                <!-- Traditional Instrumental Music Toggle -->
                 <button
                     id="audioToggleBtn"
                     onclick="toggleAudio()"
                     aria-label="Attiva o disattiva sottofondo musicale"
-                    title="Sottofondo strumentale Scozia & Irlanda"
-                    class="flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-white/10 border border-emerald-400/30 hover:border-celticGreen/70 transition cursor-pointer"
+                    title="Sottofondo strumentale Via della Seta & Caucaso"
+                    class="flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-white/10 border border-sky-400/30 hover:border-amberGold/70 transition cursor-pointer"
                 >
                     <div id="eqBars" class="flex items-end gap-[2px] h-3.5 eq-playing">
                         <span class="eq-bar h-1.5"></span>
@@ -199,7 +199,7 @@
                         <span class="eq-bar h-1.5"></span>
                         <span class="eq-bar h-2"></span>
                     </div>
-                    <span id="audioStatusLabel" class="text-[10px] font-display font-bold uppercase tracking-wider text-celticGreen">ON</span>
+                    <span id="audioStatusLabel" class="text-[10px] font-display font-bold uppercase tracking-wider text-amberGold">ON</span>
                 </button>
 
                 <!-- Admin / Live Podium Trigger -->
@@ -214,80 +214,37 @@
             </div>
         </header>
 
-        <!-- Partner Logos Bar (Transparent, No White Background Boxes) -->
-        <div class="py-3 border-b border-white/10">
-            <div class="text-center text-[10px] font-display font-bold uppercase tracking-widest text-emerald-200/80 mb-2">
-                In collaborazione con i Partner Ufficiali
-            </div>
-            <div class="grid grid-cols-3 gap-2 sm:gap-4 items-center justify-items-center">
-                <!-- Abbey - The Destination Experts (Transparent) -->
-                <div class="h-11 sm:h-12 flex items-center justify-center">
-                    <svg class="h-9 sm:h-10 w-auto max-w-full" viewBox="0 0 265 95" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Abbey The Destination Experts">
-                        <path d="M12 64L30 12H52L64 64H45C45 45 36 33 24 28C19 42 15 54 12 64Z" fill="#34D399"/>
-                        <text x="66" y="62" font-family="Montserrat, sans-serif" font-weight="900" font-size="54" letter-spacing="-1.5" fill="#E2E8F0">bbey</text>
-                        <text x="255" y="78" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11.5" letter-spacing="2.8" fill="#A7F3D0">THE DESTINATION</text>
-                        <text x="255" y="91" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11.5" letter-spacing="2.8" fill="#A7F3D0">EXPERTS</text>
-                    </svg>
-                </div>
-
-                <!-- Turismo Irlandese (Full Unclipped Width & ViewBox) -->
-                <div class="h-11 sm:h-12 flex items-center justify-center">
-                    <svg class="h-9 sm:h-10 w-auto max-w-full" viewBox="0 0 385 88" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Turismo Irlandese">
-                        <path d="M36 42C24 31 24 14 38 14C51 14 52 31 40 42" stroke="#10B981" stroke-width="5.5" stroke-linecap="round"/>
-                        <path d="M38 42C24 44 12 36 16 25C20 16 32 23 38 42" stroke="#10B981" stroke-width="5.5" stroke-linecap="round"/>
-                        <path d="M40 42C52 32 66 36 62 48C58 58 45 53 40 42" stroke="#84CC16" stroke-width="5.5" stroke-linecap="round"/>
-                        <path d="M38 43C35 55 29 66 23 73" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
-                        <text x="76" y="51" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="31" fill="#E9D5FF">Turismo</text>
-                        <text x="206" y="51" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="31" fill="#C084FC">Irlandese</text>
-                    </svg>
-                </div>
-
-                <!-- VisitBritain (Transparent) -->
-                <div class="h-11 sm:h-12 flex items-center justify-center">
-                    <svg class="h-10 sm:h-11 w-auto max-w-full" viewBox="0 0 245 96" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VisitBritain">
-                        <rect x="78" y="14" width="128" height="44" rx="4" fill="#1E3A8A" fill-opacity="0.75"/>
-                        <path d="M78 14L206 58M206 14L78 58" stroke="#FFFFFF" stroke-width="6"/>
-                        <path d="M78 14L206 58M206 14L78 58" stroke="#EF4444" stroke-width="3"/>
-                        <path d="M142 6V68M66 36H222" stroke="#FFFFFF" stroke-width="11"/>
-                        <path d="M142 6V68M66 36H222" stroke="#EF4444" stroke-width="6"/>
-                        <text x="24" y="62" font-family="Montserrat, sans-serif" font-weight="900" font-size="33" letter-spacing="1" fill="#FFFFFF">VISIT</text>
-                        <text x="26" y="86" font-family="Montserrat, sans-serif" font-weight="600" font-size="22" letter-spacing="2" fill="#F8FAFC">BRITAIN</text>
-                    </svg>
-                </div>
-            </div>
-        </div>
-
         <!-- MAIN SCREENS -->
         <main class="flex-1 flex flex-col justify-center my-auto py-4">
 
             <!-- SCREEN 0: PROJECTABLE QR CODE ENTRY SCREEN (FOR ROOM SCREEN / PROJECTOR) -->
             <section id="screen-qr" class="screen active flex-col items-center text-center">
-                <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/45 text-emerald-200 text-xs font-display font-bold uppercase tracking-widest mb-3">
-                    <span>📅 16 Febbraio • 🇬🇧 Regno Unito • 🇮🇪 Irlanda</span>
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-samarkandBlue/30 border border-sky-400/45 text-sky-200 text-xs font-display font-bold uppercase tracking-widest mb-3">
+                    <span>🇺🇿 Uzbekistan • 🇦🇲 Armenia • 🇬🇪 Georgia • 🇦🇿 Azerbaigian</span>
                 </div>
 
                 <h1 class="font-display font-black text-2xl sm:text-4xl uppercase tracking-tight leading-tight mb-2">
-                    Evento Formativo<br>
-                    <span class="bg-gradient-to-r from-emerald-300 via-teal-200 to-amberGold bg-clip-text text-transparent">
+                    Via della Seta & Caucaso<br>
+                    <span class="bg-gradient-to-r from-amberGold via-amber-200 to-turquoise bg-clip-text text-transparent">
                         Quiz Live Agenzie
                     </span>
                 </h1>
 
                 <p class="text-slate-200 text-xs sm:text-sm max-w-md mx-auto mb-4 leading-relaxed">
-                    Inquadra il <strong class="text-emerald-300">QR Code</strong> con la fotocamera del tuo smartphone per partecipare alla sfida live e salire sul <strong class="text-amberGold">Podio Top 3</strong>!
+                    Inquadra il <strong class="text-amberGold">QR Code</strong> con la fotocamera del tuo smartphone per partecipare alla sfida live e salire sul <strong class="text-white">Podio Top 3</strong>!
                 </p>
 
                 <!-- Projectable QR Code Card -->
-                <div class="glass-card rounded-3xl p-5 sm:p-6 border-emerald-400/50 max-w-sm w-full mx-auto mb-4 flex flex-col items-center">
-                    <div class="bg-white p-3.5 rounded-2xl shadow-[0_0_35px_rgba(16,185,129,0.35)] mb-3">
+                <div class="glass-card rounded-3xl p-5 sm:p-6 border-amberGold/55 max-w-sm w-full mx-auto mb-4 flex flex-col items-center">
+                    <div class="bg-white p-3.5 rounded-2xl shadow-[0_0_35px_rgba(245,158,11,0.38)] mb-3">
                         <div id="eventQrBox" class="w-48 h-48 sm:w-56 sm:h-56 flex items-center justify-center"></div>
                     </div>
 
-                    <div class="text-xs font-display font-extrabold uppercase tracking-wider text-emerald-300 mb-1">
+                    <div class="text-xs font-display font-extrabold uppercase tracking-wider text-amberGold mb-1">
                         📱 Scansiona e Gioca Ora
                     </div>
                     <div id="qrTargetUrlText" class="text-[11px] text-slate-300 break-all max-w-full px-2">
-                        https://go4sea-uk-irlanda-16feb.netlify.app/
+                        https://go4sea-viadellaseta-caucaso.netlify.app/
                     </div>
 
                     <!-- Optional Quick Link Customizer for Organizers -->
@@ -297,12 +254,12 @@
                                 type="url"
                                 id="customQrUrlInput"
                                 placeholder="Incolla il link definitivo del quiz..."
-                                class="flex-1 px-3 py-2 rounded-xl bg-white/10 border border-emerald-400/30 text-white placeholder-slate-400 text-xs focus:outline-none focus:border-celticGreen"
+                                class="flex-1 px-3 py-2 rounded-xl bg-white/10 border border-sky-400/30 text-white placeholder-slate-400 text-xs focus:outline-none focus:border-amberGold"
                             >
                             <button
                                 type="button"
                                 onclick="applyCustomQrUrl()"
-                                class="px-3 py-2 rounded-xl bg-celticGreen text-obsidian text-xs font-display font-extrabold uppercase cursor-pointer"
+                                class="px-3 py-2 rounded-xl bg-amberGold text-obsidian text-xs font-display font-extrabold uppercase cursor-pointer"
                             >
                                 Aggiorna
                             </button>
@@ -315,14 +272,14 @@
                     <button
                         type="button"
                         onclick="goToRegistrationFromQr()"
-                        class="flex-1 py-3.5 px-5 rounded-2xl font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider text-obsidian bg-gradient-to-r from-emerald-300 via-teal-300 to-amberGold shadow-[0_0_24px_rgba(16,185,129,0.45)] hover:brightness-110 active:scale-[0.98] transition cursor-pointer"
+                        class="flex-1 py-3.5 px-5 rounded-2xl font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider text-obsidian bg-gradient-to-r from-amberGold via-amber-300 to-turquoise shadow-[0_0_24px_rgba(245,158,11,0.45)] hover:brightness-110 active:scale-[0.98] transition cursor-pointer"
                     >
                         PARTECIPA DA QUESTO DISPOSITIVO →
                     </button>
                     <button
                         type="button"
                         onclick="toggleQrLinkEditor()"
-                        class="py-3.5 px-4 rounded-2xl bg-white/10 border border-emerald-400/30 hover:border-celticGreen/60 text-xs font-display font-bold uppercase tracking-wider text-slate-200 transition cursor-pointer"
+                        class="py-3.5 px-4 rounded-2xl bg-white/10 border border-sky-400/30 hover:border-amberGold/60 text-xs font-display font-bold uppercase tracking-wider text-slate-200 transition cursor-pointer"
                         title="Modifica URL del QR Code"
                     >
                         ✏️ Link
@@ -332,54 +289,65 @@
 
             <!-- SCREEN 1: REGISTRATION & DESTINATION SHOWCASE -->
             <section id="screen-welcome" class="screen flex-col items-center text-center">
-                <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/45 text-emerald-200 text-xs font-display font-bold uppercase tracking-widest mb-3">
-                    <span>📅 16 Febbraio • 🇬🇧 Regno Unito • 🇮🇪 Irlanda</span>
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-samarkandBlue/30 border border-sky-400/45 text-sky-200 text-xs font-display font-bold uppercase tracking-widest mb-3">
+                    <span>🇺🇿 Uzbekistan • 🇦🇲 Armenia • 🇬🇪 Georgia • 🇦🇿 Azerbaigian</span>
                 </div>
 
                 <h1 class="font-display font-black text-2xl sm:text-4xl uppercase tracking-tight leading-tight mb-2">
-                    Evento Formativo<br>
-                    <span class="bg-gradient-to-r from-emerald-300 via-teal-200 to-amberGold bg-clip-text text-transparent">
+                    Via della Seta & Caucaso<br>
+                    <span class="bg-gradient-to-r from-amberGold via-amber-200 to-turquoise bg-clip-text text-transparent">
                         Quiz Live Agenzie
                     </span>
                 </h1>
 
                 <p class="text-slate-200 text-xs sm:text-sm max-w-lg mx-auto mb-4 leading-relaxed">
-                    Metti alla prova la tua conoscenza delle destinazioni: <strong class="text-white">10 domande</strong> da 15 secondi ciascuna. Più sei veloce e preciso, più punti conquisti per salire sul <strong class="text-amberGold">Podio Top 3</strong>!
+                    Metti alla prova la tua conoscenza delle destinazioni: <strong class="text-white">10 domande</strong> da 20 secondi ciascuna. Più sei veloce e preciso, più punti conquisti per salire sul <strong class="text-amberGold">Podio Top 3</strong>!
                 </p>
 
-                <!-- Destination Photo Gallery (England, Scotland, Ireland) -->
-                <div class="w-full grid grid-cols-3 gap-2.5 mb-4">
-                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-emerald-400/35 shadow-lg group">
+                <!-- Destination Photo Gallery (Uzbekistan, Armenia, Georgia, Azerbaigian) -->
+                <div class="w-full grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4">
+                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-sky-400/35 shadow-lg group">
                         <img
-                            src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600&q=80"
-                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/0F2557/FFFFFF?text=Inghilterra';"
-                            alt="Londra e Big Ben, Inghilterra"
+                            src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=600&q=80"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/0D2B4E/F59E0B?text=Uzbekistan';"
+                            alt="Piazza Registan a Samarcanda, Uzbekistan"
                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                         >
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
-                        <span class="absolute bottom-2 left-2.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-200">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inghilterra</span>
+                        <span class="absolute bottom-2 left-2.5 text-[10px] sm:text-xs font-display font-extrabold uppercase tracking-wider text-amber-200">🇺🇿 Uzbekistan</span>
                     </div>
 
-                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-emerald-400/35 shadow-lg group">
+                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-sky-400/35 shadow-lg group">
                         <img
-                            src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?auto=format&fit=crop&w=600&q=80"
-                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/064E3B/FFFFFF?text=Scozia';"
-                            alt="Castelli e Highlands, Scozia"
+                            src="https://images.unsplash.com/photo-1600758208050-a22f17dc5bb9?auto=format&fit=crop&w=600&q=80"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/C81E32/FFFFFF?text=Armenia';"
+                            alt="Monastero di Khor Virap e Monte Ararat, Armenia"
                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                         >
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
-                        <span class="absolute bottom-2 left-2.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-200">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scozia</span>
+                        <span class="absolute bottom-2 left-2.5 text-[10px] sm:text-xs font-display font-extrabold uppercase tracking-wider text-amber-200">🇦🇲 Armenia</span>
                     </div>
 
-                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-emerald-400/35 shadow-lg group">
+                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-sky-400/35 shadow-lg group">
                         <img
-                            src="https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=600&q=80"
-                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/10B981/FFFFFF?text=Irlanda';"
-                            alt="Scogliere di Moher, Irlanda"
+                            src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=600&q=80"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/1D63B8/FFFFFF?text=Georgia';"
+                            alt="Chiesa della Trinità di Gergeti sul Caucaso, Georgia"
                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                         >
                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
-                        <span class="absolute bottom-2 left-2.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-200">🇮🇪 Irlanda</span>
+                        <span class="absolute bottom-2 left-2.5 text-[10px] sm:text-xs font-display font-extrabold uppercase tracking-wider text-amber-200">🇬🇪 Georgia</span>
+                    </div>
+
+                    <div class="relative h-24 sm:h-28 rounded-2xl overflow-hidden border border-sky-400/35 shadow-lg group">
+                        <img
+                            src="https://images.unsplash.com/photo-1596306499398-8d88944a5ec4?auto=format&fit=crop&w=600&q=80"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x400/009FB7/FFFFFF?text=Azerbaigian';"
+                            alt="Flame Towers e città vecchia di Baku, Azerbaigian"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                        <span class="absolute bottom-2 left-2.5 text-[10px] sm:text-xs font-display font-extrabold uppercase tracking-wider text-amber-200">🇦🇿 Azerbaigian</span>
                     </div>
                 </div>
 
@@ -387,7 +355,7 @@
                 <form id="registrationForm" onsubmit="startQuiz(event)" class="w-full glass-card rounded-3xl p-5 sm:p-6 text-left space-y-4">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                         <div>
-                            <label for="agentNameInput" class="block text-xs font-display font-bold uppercase tracking-wider text-celticGreen mb-1.5">
+                            <label for="agentNameInput" class="block text-xs font-display font-bold uppercase tracking-wider text-amberGold mb-1.5">
                                 Nome e Cognome Agente *
                             </label>
                             <input
@@ -396,12 +364,12 @@
                                 required
                                 maxlength="40"
                                 placeholder="Es. Marco Rossi"
-                                class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-emerald-400/30 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-celticGreen transition"
+                                class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-sky-400/30 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amberGold transition"
                             >
                         </div>
 
                         <div>
-                            <label for="agencyNameInput" class="block text-xs font-display font-bold uppercase tracking-wider text-celticGreen mb-1.5">
+                            <label for="agencyNameInput" class="block text-xs font-display font-bold uppercase tracking-wider text-amberGold mb-1.5">
                                 Nome Agenzia di Viaggi *
                             </label>
                             <input
@@ -410,7 +378,7 @@
                                 required
                                 maxlength="50"
                                 placeholder="Es. Orizzonti Travel"
-                                class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-emerald-400/30 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-celticGreen transition"
+                                class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-sky-400/30 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amberGold transition"
                             >
                         </div>
                     </div>
@@ -424,14 +392,14 @@
                             id="agencyCityInput"
                             maxlength="35"
                             placeholder="Es. Roma / Bari / Milano"
-                            class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-emerald-400/30 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-celticGreen transition"
+                            class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-sky-400/30 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amberGold transition"
                         >
                     </div>
 
                     <div class="pt-1">
                         <button
                             type="submit"
-                            class="w-full py-4 px-6 rounded-2xl font-display font-extrabold text-sm sm:text-base uppercase tracking-wider text-obsidian bg-gradient-to-r from-emerald-300 via-teal-300 to-amberGold shadow-[0_0_28px_rgba(16,185,129,0.45)] hover:brightness-110 active:scale-[0.98] transition cursor-pointer"
+                            class="w-full py-4 px-6 rounded-2xl font-display font-extrabold text-sm sm:text-base uppercase tracking-wider text-obsidian bg-gradient-to-r from-amberGold via-amber-300 to-turquoise shadow-[0_0_28px_rgba(245,158,11,0.45)] hover:brightness-110 active:scale-[0.98] transition cursor-pointer"
                         >
                             INIZIA LA SFIDA (10 DOMANDE) 🚀
                         </button>
@@ -441,7 +409,7 @@
                         <button
                             type="button"
                             onclick="showScreen('screen-qr')"
-                            class="text-[11px] font-display font-bold uppercase tracking-wider text-emerald-300/80 hover:text-emerald-200 transition cursor-pointer"
+                            class="text-[11px] font-display font-bold uppercase tracking-wider text-sky-300 hover:text-amberGold transition cursor-pointer"
                         >
                             ← Mostra QR Code proiettabile
                         </button>
@@ -454,11 +422,11 @@
                 <!-- Top Quiz Status Bar -->
                 <div class="flex items-center justify-between gap-3 mb-3">
                     <div>
-                        <span id="questionCounterBadge" class="text-xs font-display font-extrabold uppercase tracking-widest text-celticGreen">
+                        <span id="questionCounterBadge" class="text-xs font-display font-extrabold uppercase tracking-widest text-amberGold">
                             Domanda 1 / 10
                         </span>
-                        <div id="questionDestTag" class="text-[11px] font-semibold text-emerald-200 mt-0.5">
-                            🇮🇪 Irlanda
+                        <div id="questionDestTag" class="text-[11px] font-semibold text-sky-200 mt-0.5">
+                            🇺🇿 Uzbekistan • Via della Seta
                         </div>
                     </div>
 
@@ -468,8 +436,8 @@
                             <div id="liveScoreDisplay" class="font-display font-black text-lg text-amberGold leading-none">0</div>
                         </div>
 
-                        <div id="timerCircle" class="w-12 h-12 rounded-2xl bg-white/10 border border-celticGreen/50 flex flex-col items-center justify-center shrink-0">
-                            <span id="timerSecondsText" class="font-display font-black text-base text-white leading-none">15</span>
+                        <div id="timerCircle" class="w-12 h-12 rounded-2xl bg-white/10 border border-amberGold/50 flex flex-col items-center justify-center shrink-0">
+                            <span id="timerSecondsText" class="font-display font-black text-base text-white leading-none">20</span>
                             <span class="text-[9px] uppercase text-slate-300">sec</span>
                         </div>
                     </div>
@@ -477,7 +445,7 @@
 
                 <!-- Timer Progress Bar -->
                 <div class="w-full h-2 rounded-full bg-white/15 overflow-hidden mb-4">
-                    <div id="timerBarFill" class="timer-bar-fill h-full bg-gradient-to-r from-celticGreen to-amberGold rounded-full" style="width: 100%"></div>
+                    <div id="timerBarFill" class="timer-bar-fill h-full bg-gradient-to-r from-amberGold to-turquoise rounded-full" style="width: 100%"></div>
                 </div>
 
                 <!-- Question Card with Destination Photo Banner -->
@@ -485,13 +453,13 @@
                     <div class="relative h-28 sm:h-36 w-full overflow-hidden">
                         <img
                             id="questionBannerImg"
-                            src="https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=900&q=80"
-                            alt="Destinazione Regno Unito & Irlanda"
+                            src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=900&q=80"
+                            alt="Destinazione Via della Seta & Caucaso"
                             class="w-full h-full object-cover transition-all duration-500"
                         >
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#081A17] via-[#081A17]/35 to-transparent"></div>
-                        <span id="questionPhotoCaption" class="absolute bottom-2.5 left-4 px-2.5 py-1 rounded-lg bg-black/55 backdrop-blur-md text-[11px] font-display font-bold text-emerald-200 border border-emerald-400/30">
-                            🇮🇪 Irlanda
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#09192D] via-[#09192D]/35 to-transparent"></div>
+                        <span id="questionPhotoCaption" class="absolute bottom-2.5 left-4 px-2.5 py-1 rounded-lg bg-black/55 backdrop-blur-md text-[11px] font-display font-bold text-amber-200 border border-amber-400/30">
+                            🇺🇿 Uzbekistan
                         </span>
                     </div>
 
@@ -517,7 +485,7 @@
                 <button
                     id="nextQuestionBtn"
                     onclick="goToNextQuestion()"
-                    class="hidden w-full py-4 px-6 rounded-2xl font-display font-extrabold text-sm uppercase tracking-wider text-obsidian bg-gradient-to-r from-emerald-300 via-teal-300 to-amberGold shadow-[0_0_24px_rgba(16,185,129,0.4)] hover:brightness-110 transition cursor-pointer"
+                    class="hidden w-full py-4 px-6 rounded-2xl font-display font-extrabold text-sm uppercase tracking-wider text-obsidian bg-gradient-to-r from-amberGold via-amber-300 to-turquoise shadow-[0_0_24px_rgba(245,158,11,0.4)] hover:brightness-110 transition cursor-pointer"
                 >
                     PROSSIMA DOMANDA →
                 </button>
@@ -525,24 +493,24 @@
 
             <!-- SCREEN 3: PARTICIPANT FINAL RESULT -->
             <section id="screen-result" class="screen flex-col items-center text-center">
-                <div class="w-full glass-card rounded-3xl p-6 sm:p-8 border-celticGreen/55 mb-5 relative overflow-hidden">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-celticGreen/20 border border-celticGreen/45 text-emerald-200 text-xs font-display font-bold uppercase tracking-widest mb-4">
+                <div class="w-full glass-card rounded-3xl p-6 sm:p-8 border-amberGold/55 mb-5 relative overflow-hidden">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald/20 border border-emerald/45 text-emerald text-xs font-display font-bold uppercase tracking-widest mb-4">
                         <span>✅ Test Completato</span>
                     </div>
 
                     <h2 id="finalAgentName" class="font-display font-black text-2xl sm:text-3xl text-white uppercase tracking-tight">
                         Marco Rossi
                     </h2>
-                    <p id="finalAgencyLabel" class="text-celticGreen font-semibold text-xs sm:text-sm mt-1 mb-6">
+                    <p id="finalAgencyLabel" class="text-amberGold font-semibold text-xs sm:text-sm mt-1 mb-6">
                         Orizzonti Travel
                     </p>
 
                     <!-- Score Highlight -->
-                    <div class="bg-black/40 rounded-3xl p-5 border border-emerald-400/25 mb-5">
+                    <div class="bg-black/40 rounded-3xl p-5 border border-amber-400/25 mb-5">
                         <div class="text-xs font-display font-bold uppercase tracking-widest text-slate-300 mb-1">
                             Punteggio Totale Ottenuto
                         </div>
-                        <div id="finalScoreValue" class="font-display font-black text-5xl sm:text-6xl bg-gradient-to-r from-emerald-300 via-teal-200 to-amberGold bg-clip-text text-transparent">
+                        <div id="finalScoreValue" class="font-display font-black text-5xl sm:text-6xl bg-gradient-to-r from-amberGold via-amber-200 to-turquoise bg-clip-text text-transparent">
                             8.450
                         </div>
                         <div class="text-xs text-slate-300 mt-1">punti</div>
@@ -552,11 +520,11 @@
                     <div class="grid grid-cols-3 gap-2.5 mb-5">
                         <div class="bg-white/5 rounded-2xl p-3 border border-white/10">
                             <div class="text-[10px] uppercase tracking-wider text-slate-400">Risposte Esatte</div>
-                            <div id="finalCorrectCount" class="font-display font-black text-lg text-celticGreen mt-0.5">8 / 10</div>
+                            <div id="finalCorrectCount" class="font-display font-black text-lg text-emerald mt-0.5">8 / 10</div>
                         </div>
                         <div class="bg-white/5 rounded-2xl p-3 border border-white/10">
                             <div class="text-[10px] uppercase tracking-wider text-slate-400">Tempo Totale</div>
-                            <div id="finalTotalTime" class="font-display font-black text-lg text-emerald-200 mt-0.5">64.2s</div>
+                            <div id="finalTotalTime" class="font-display font-black text-lg text-sky-300 mt-0.5">64.2s</div>
                         </div>
                         <div class="bg-white/5 rounded-2xl p-3 border border-white/10">
                             <div class="text-[10px] uppercase tracking-wider text-slate-400">Posizione</div>
@@ -565,7 +533,7 @@
                     </div>
 
                     <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                        Il tuo punteggio è stato registrato! Resta in sala per la proclamazione dal vivo dei <strong class="text-amberGold">3 vincitori sul Podio</strong>.
+                        Il tuo punteggio è stato registrato! Resta sintonizzato per la proclamazione dal vivo dei <strong class="text-amberGold">3 vincitori sul Podio</strong>.
                     </p>
                 </div>
 
@@ -589,7 +557,7 @@
             <section id="screen-admin" class="screen flex-col">
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                     <div>
-                        <span class="text-xs font-display font-bold uppercase tracking-widest text-celticGreen">Regia Evento 16 Febbraio</span>
+                        <span class="text-xs font-display font-bold uppercase tracking-widest text-amberGold">Regia Evento Formativo</span>
                         <h2 class="font-display font-black text-xl sm:text-2xl text-white uppercase">
                             🏆 Podio Vincitori Top 3
                         </h2>
@@ -598,7 +566,7 @@
                     <div class="flex items-center gap-2">
                         <button
                             onclick="showScreen('screen-qr')"
-                            class="px-3 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/45 hover:bg-emerald-500/30 text-xs font-display font-bold text-emerald-200 cursor-pointer"
+                            class="px-3 py-2 rounded-xl bg-amberGold/20 border border-amberGold/45 hover:bg-amberGold/30 text-xs font-display font-bold text-amberGold cursor-pointer"
                         >
                             📱 QR Code
                         </button>
@@ -619,7 +587,7 @@
                 <!-- Full Leaderboard Card -->
                 <div class="glass-card rounded-3xl p-4 sm:p-5 mb-4">
                     <div class="flex items-center justify-between mb-3">
-                        <h3 class="font-display font-extrabold text-sm uppercase tracking-wider text-celticGreen">
+                        <h3 class="font-display font-extrabold text-sm uppercase tracking-wider text-sky-300">
                             Classifica Completa (<span id="totalParticipantsCount">0</span>)
                         </h3>
                         <div class="flex items-center gap-1.5">
@@ -632,7 +600,7 @@
                             </button>
                             <button
                                 onclick="exportLeaderboardCSV()"
-                                class="px-3 py-1.5 rounded-xl bg-celticGreen/20 border border-celticGreen/45 text-emerald-200 hover:bg-celticGreen/30 text-xs font-display font-bold transition cursor-pointer"
+                                class="px-3 py-1.5 rounded-xl bg-emerald/20 border border-emerald/45 text-emerald hover:bg-emerald/30 text-xs font-display font-bold transition cursor-pointer"
                             >
                                 📥 Esporta CSV / Excel
                             </button>
@@ -645,7 +613,7 @@
                 </div>
 
                 <!-- Cloud Live Sync Box (Firebase Realtime Database) -->
-                <div class="glass-card rounded-2xl p-3.5 mb-3 border-celticGreen/35">
+                <div class="glass-card rounded-2xl p-3.5 mb-3 border-sky-400/35">
                     <div class="flex items-center justify-between gap-2 mb-2">
                         <span class="text-[11px] font-display font-extrabold uppercase tracking-wider text-amberGold">☁️ Ricezione Live dagli Smartphone (Cloud)</span>
                         <span id="cloudSyncBadge" class="text-[10px] font-display font-bold px-2 py-0.5 rounded-full bg-white/10 text-slate-300">Solo Locale</span>
@@ -655,7 +623,7 @@
                             type="url"
                             id="firebaseDbUrlInput"
                             placeholder="Incolla URL Firebase Realtime DB (https://...firebaseio.com)"
-                            class="flex-1 px-3 py-2 rounded-xl bg-white/10 border border-emerald-400/30 text-white placeholder-slate-400 text-xs focus:outline-none focus:border-celticGreen"
+                            class="flex-1 px-3 py-2 rounded-xl bg-white/10 border border-sky-400/30 text-white placeholder-slate-400 text-xs focus:outline-none focus:border-sky-400"
                         >
                         <button
                             type="button"
@@ -692,8 +660,8 @@
         </main>
 
         <!-- Footer -->
-        <footer class="text-center text-[11px] text-slate-300/80 pt-3 border-t border-emerald-400/20">
-            GO4SEA Tour Operator • Evento Formativo 16 Febbraio (Regno Unito & Irlanda)
+        <footer class="text-center text-[11px] text-slate-300/80 pt-3 border-t border-sky-400/20">
+            GO4SEA Tour Operator • Evento Formativo Via della Seta & Caucaso (Uzbekistan, Armenia, Georgia, Azerbaigian)
         </footer>
     </div>
 
@@ -712,7 +680,7 @@
                 maxlength="8"
                 placeholder="PIN Regia"
                 onkeydown="if(event.key==='Enter') verifyAdminPin()"
-                class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-emerald-400/30 text-white text-center font-display font-bold tracking-widest text-lg mb-4 focus:outline-none focus:border-celticGreen"
+                class="w-full px-4 py-3 rounded-2xl bg-white/10 border border-sky-400/30 text-white text-center font-display font-bold tracking-widest text-lg mb-4 focus:outline-none focus:border-amberGold"
             >
             <div class="flex gap-2">
                 <button
@@ -731,178 +699,178 @@
         </div>
     </div>
 
-    <!-- Native Audio Element for Pure Instrumental Scottish & Irish Fusion -->
-    <audio id="celticAudioPlayer" autoplay playsinline preload="auto" loop></audio>
+    <!-- Native Audio Element for Silk Road & Caucasus Instrumental Background -->
+    <audio id="silkroadAudioPlayer" autoplay playsinline preload="auto" loop></audio>
 
     <!-- Custom Toast Notification -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl bg-slate-900/95 border border-celticGreen text-white text-xs sm:text-sm font-medium shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300 text-center max-w-[90vw]"></div>
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl bg-slate-900/95 border border-amberGold text-white text-xs sm:text-sm font-medium shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300 text-center max-w-[90vw]"></div>
 
     <script>
         // ==========================================
-        // 10 QUESTIONS: UK & IRELAND (5 IMMEDIATE + 5 IN-DEPTH)
+        // 10 QUESTIONS: UZBEKISTAN, ARMENIA, GEORGIA & AZERBAIJAN
         // ==========================================
         const QUESTIONS = [
             // --- 5 IMMEDIATE QUESTIONS ---
             {
                 id: 1,
-                destination: '🇮🇪 Irlanda • Costa Atlantica',
-                photo: 'https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/064E3B/FFFFFF?text=Scogliere+di+Moher+-+Irlanda',
-                question: 'In quale contea irlandese si trovano le spettacolari Scogliere di Moher (Cliffs of Moher), a picco sull’Oceano Atlantico?',
+                destination: '🇺🇿 Uzbekistan • Via della Seta',
+                photo: 'https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/0D2B4E/F59E0B?text=Samarcanda+-+Uzbekistan',
+                question: 'Qual è la celebre piazza monumentale di Samarcanda circondata dalle tre maestose madrase di Ulug Beg, Sher-Dor e Tilya-Kori?',
                 options: [
-                    'Contea di Clare',
-                    'Contea di Cork',
-                    'Contea di Donegal',
-                    'Contea di Wexford'
+                    'Piazza Registan',
+                    'Piazza Naqsh-e Jahan',
+                    'Piazza Lyabi-Hauz',
+                    'Piazza Chorsu'
                 ],
                 correctIndex: 0,
-                explanation: 'Le Scogliere di Moher si ergono fino a 214 metri sull’Oceano Atlantico nella Contea di Clare, lungo la Wild Atlantic Way.'
+                explanation: 'Piazza Registan è il cuore pulsante dell’antica Samarcanda e uno dei complessi architettonici islamici più celebri al mondo.'
             },
             {
                 id: 2,
-                destination: '🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scozia • Edimburgo',
-                photo: 'https://images.unsplash.com/photo-1506377585622-bedcbb027afc?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/0F2557/FFFFFF?text=Edimburgo+-+Royal+Mile',
-                question: 'Qual è il nome della celebre arteria storica di Edimburgo che collega il Castello al Palazzo di Holyroodhouse?',
+                destination: '🇦🇲 Armenia • Caucaso Meridionale',
+                photo: 'https://images.unsplash.com/photo-1600758208050-a22f17dc5bb9?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/C81E32/FFFFFF?text=Khor+Virap+e+Monte+Ararat',
+                question: 'Quale iconica montagna biblica domina l’orizzonte della capitale Yerevan e del monastero armeno di Khor Virap?',
                 options: [
-                    'Royal Mile',
-                    'Princes Street',
-                    'Victoria Embankment',
-                    'Highland Way'
+                    'Il Monte Ararat',
+                    'Il Monte Kazbek',
+                    'Il Monte Elbrus',
+                    'Il Monte Damavand'
                 ],
                 correctIndex: 0,
-                explanation: 'Il Royal Mile attraversa il cuore della Old Town di Edimburgo ed è lungo esattamente un miglio scozzese.'
+                explanation: 'Dal monastero di Khor Virap si ammira la vista più ravvicinata e spettacolare sul profilo innevato del Monte Ararat (5.137 m).'
             },
             {
                 id: 3,
-                destination: '🏴󠁧󠁢󠁥󠁮󠁧󠁿 Inghilterra • Siti UNESCO',
-                photo: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/0F2557/FFFFFF?text=Stonehenge+-+Inghilterra',
-                question: 'In quale contea inglese si trova il celebre sito megalitico preistorico di Stonehenge?',
+                destination: '🇬🇪 Georgia • Tra Europa e Asia',
+                photo: 'https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/1D63B8/FFFFFF?text=Tbilisi+e+Caucaso+-+Georgia',
+                question: 'Qual è la capitale della Georgia, celebre per le terme sulfuree di Abanotubani, i balconi in legno intagliato e la fortezza di Narikala?',
                 options: [
-                    'Wiltshire',
-                    'Cornovaglia',
-                    'Yorkshire',
-                    'Kent'
+                    'Tbilisi',
+                    'Batumi',
+                    'Kutaisi',
+                    'Mtskheta'
                 ],
                 correctIndex: 0,
-                explanation: 'Stonehenge sorge nella piana di Salisbury, nel Wiltshire, ed è uno dei siti UNESCO più visitati del Regno Unito.'
+                explanation: 'Tbilisi significa "luogo caldo" in georgiano, proprio per le sorgenti termali sulfuree attorno alle quali fu fondata nel V secolo.'
             },
             {
                 id: 4,
-                destination: '🇮🇪 Irlanda • Dublino',
-                photo: 'https://images.unsplash.com/photo-1549918864-48ac978761a4?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/064E3B/F59E0B?text=Trinity+College+-+Dublino',
-                question: 'Quale celebre manoscritto miniato del IX secolo è custodito nella Old Library del Trinity College di Dublino?',
+                destination: '🇦🇿 Azerbaigian • Terra del Fuoco',
+                photo: 'https://images.unsplash.com/photo-1596306499398-8d88944a5ec4?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/009FB7/FFFFFF?text=Baku+e+Mar+Caspio+-+Azerbaigian',
+                question: 'Sulle rive di quale grande bacino interno sorge Baku, capitale dell’Azerbaigian nota per le Flame Towers e il Palazzo degli Shirvanshah?',
                 options: [
-                    'Il Libro di Kells (Book of Kells)',
-                    'La Magna Carta',
-                    'Il Domesday Book',
-                    'Il Libro di Armagh'
+                    'Il Mar Caspio',
+                    'Il Mar Nero',
+                    'Il Lago d’Aral',
+                    'Il Lago Sevan'
                 ],
                 correctIndex: 0,
-                explanation: 'Il Libro di Kells contiene i quattro Vangeli riccamente decorati dai monaci celtici ed è il tesoro simbolo di Dublino.'
+                explanation: 'Baku si affaccia sul Mar Caspio ed è la capitale situata più in basso rispetto al livello del mare al mondo (-28 metri).'
             },
             {
                 id: 5,
-                destination: '🇬🇧 Regno Unito • Geografia',
-                photo: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/1E3A8A/FFFFFF?text=Le+4+Nazioni+del+Regno+Unito',
-                question: 'Quali sono le quattro nazioni costitutive che formano il Regno Unito (United Kingdom)?',
+                destination: '🇺🇿 Uzbekistan • Logistica & Collegamenti',
+                photo: 'https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/0D2B4E/F59E0B?text=Treno+Afrosiyob+-+Uzbekistan',
+                question: 'Qual è il nome del moderno treno ad alta velocità che collega comodamente Tashkent, Samarcanda e Bukhara in Uzbekistan?',
                 options: [
-                    'Inghilterra, Scozia, Galles e Irlanda del Nord',
-                    'Inghilterra, Scozia, Galles e Repubblica d’Irlanda',
-                    'Inghilterra, Scozia, Cornovaglia e Isola di Man',
-                    'Inghilterra, Irlanda del Nord, Isola di Wight e Galles'
+                    'Afrosiyob',
+                    'Sharq Express',
+                    'Samarkand Arrow',
+                    'Sogdiana Rail'
                 ],
                 correctIndex: 0,
-                explanation: 'Il Regno Unito comprende Gran Bretagna (Inghilterra, Scozia, Galles) e Irlanda del Nord; la Repubblica d’Irlanda è uno Stato indipendente UE.'
+                explanation: 'Il treno ad alta velocità Afrosiyob permette di coprire la tratta Tashkent–Samarcanda in poco più di 2 ore con standard elevati.'
             },
 
             // --- 5 MORE IN-DEPTH / PRODUCT QUESTIONS ---
             {
                 id: 6,
-                destination: '🇬🇧 Irlanda del Nord • Meraviglie Naturali',
-                photo: 'https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/0F2557/34D399?text=Giants+Causeway+-+Antrim',
-                question: 'In quale contea dell’Irlanda del Nord si trova il Giant’s Causeway (Selciato del Gigante), formato da circa 40.000 colonne esagonali di basalto?',
+                destination: '🇬🇪 Georgia • Tradizione Enologica UNESCO',
+                photo: 'https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/1D63B8/FFFFFF?text=Qvevri+e+Vino+-+Georgia',
+                question: 'Come si chiamano le grandi anfore di terracotta interrate utilizzate da oltre 8.000 anni in Georgia per vinificare (Patrimonio Immateriale UNESCO)?',
                 options: [
-                    'Contea di Antrim',
-                    'Contea di Fermanagh',
-                    'Contea di Down',
-                    'Contea di Tyrone'
+                    'Qvevri',
+                    'Tandoor',
+                    'Khachapuri',
+                    'Suzani'
                 ],
                 correctIndex: 0,
-                explanation: 'Il Giant’s Causeway si trova lungo la Causeway Coastal Route nella Contea di Antrim ed è Patrimonio UNESCO dal 1986.'
+                explanation: 'La vinificazione tradizionale georgiana nelle anfore Qvevri interrate nella regione del Kakheti è riconosciuta dall’UNESCO come patrimonio dell’umanità.'
             },
             {
                 id: 7,
-                destination: '🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scozia • Highlands & Isole',
-                photo: 'https://images.unsplash.com/photo-1506377585622-bedcbb027afc?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/064E3B/A7F3D0?text=Eilean+Donan+Castle',
-                question: 'Quale iconico castello delle Highlands sorge su un isolotto alla confluenza di tre loch lungo la strada verso l’Isola di Skye?',
+                destination: '🇦🇲 Armenia • Archeologia & Architettura',
+                photo: 'https://images.unsplash.com/photo-1600758208050-a22f17dc5bb9?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/C81E32/FFFFFF?text=Tempio+di+Garni+-+Armenia',
+                question: 'Quale monumento unico in tutta l’ex Unione Sovietica si trova a Garni, vicino al monastero rupestre di Geghard in Armenia?',
                 options: [
-                    'Eilean Donan Castle',
-                    'Dunnottar Castle',
-                    'Balmoral Castle',
-                    'Glamis Castle'
+                    'L’unico tempio pagano colonnato di stile greco-romano conservato nella regione',
+                    'La più antica moschea in legno intagliato del Caucaso',
+                    'Una fortezza crociata costruita dai Cavalieri Templari',
+                    'Un osservatorio astronomico sotterraneo di epoca mongola'
                 ],
                 correctIndex: 0,
-                explanation: 'Eilean Donan Castle, collegato alla terraferma da un ponte in pietra ad archi, è uno dei castelli più fotografati di tutta la Scozia.'
+                explanation: 'Eretto nel I secolo d.C. dal re Tiridate I, il Tempio di Garni è l’unico tempio colonnato classico sopravvissuto alla cristianizzazione dell’Armenia nel 301 d.C.'
             },
             {
                 id: 8,
-                destination: '🇮🇪 Irlanda • Connemara & Ovest',
-                photo: 'https://images.unsplash.com/photo-1549918864-48ac978761a4?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/065F46/FDE68A?text=Kylemore+Abbey+-+Connemara',
-                question: 'Quale celebre abbazia neogotica specchiata su un lago è il gioiello architettonico della regione del Connemara (Contea di Galway)?',
+                destination: '🇦🇿 Azerbaigian • Meraviglie Naturali & UNESCO',
+                photo: 'https://images.unsplash.com/photo-1596306499398-8d88944a5ec4?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/009FB7/FFFFFF?text=Gobustan+-+Azerbaigian',
+                question: 'Per quali due fenomeni straordinari è famoso il Parco Nazionale di Gobustan, a sud di Baku in Azerbaigian?',
                 options: [
-                    'Kylemore Abbey',
-                    'Muckross Abbey',
-                    'Rock of Cashel',
-                    'Jerpoint Abbey'
+                    'Oltre 6.000 incisioni rupestri preistoriche (UNESCO) e i vulcani di fango attivi',
+                    'Geyser termali bollenti e fiordi di ghiaccio perenne',
+                    'Canyon di sale rosa e foreste di bambù giganti',
+                    'Dune di sabbia rossa alte 300 metri e oasi di palme da dattero'
                 ],
                 correctIndex: 0,
-                explanation: 'Kylemore Abbey, con i suoi Victorian Walled Gardens, è una delle tappe imprescindibili dei tour nell’ovest dell’Irlanda.'
+                explanation: 'Gobustan custodisce graffiti rupestri risalenti fino a 40.000 anni fa e ospita una delle più alte concentrazioni al mondo di vulcani di fango.'
             },
             {
                 id: 9,
-                destination: '🇮🇪🇬🇧 Gastronomia & Tradizione',
-                photo: 'https://images.unsplash.com/photo-1549918864-48ac978761a4?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/064E3B/FDE68A?text=Gastronomia+Tipica+UK+e+Irlanda',
-                question: 'Qual è l’ingrediente principale tradizionale dell’autentico "Irish Stew", lo stufato simbolo della cucina irlandese?',
+                destination: '🇺🇿 Uzbekistan • Città Museo della Khorezm',
+                photo: 'https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/0D2B4E/F59E0B?text=Itchan+Kala+Khiva+-+Uzbekistan',
+                question: 'Come si chiama la città interna fortificata di Khiva, circondata da possenti mura in mattoni crudi e primo sito dell’Uzbekistan iscritto nel Patrimonio UNESCO?',
                 options: [
-                    'Carne di agnello o montone con patate e cipolle',
-                    'Salmone affumicato con panna acida e aneto',
-                    'Filetto di cervo marinato nel whisky torbato',
-                    'Merluzzo pastellato fritto con purea di piselli'
+                    'Itchan Kala',
+                    'Ark di Bukhara',
+                    'Shakhi Zinda',
+                    'Kalyan Minaret'
                 ],
                 correctIndex: 0,
-                explanation: 'L’autentico Irish Stew nasce nella tradizione rurale irlandese a base di agnello/montone cotto lentamente con patate e cipolle.'
+                explanation: 'Itchan Kala ("città interna") conserva intatti oltre 50 monumenti storici, minareti rivestiti di maioliche turchesi e palazzi dei Khan di Khiva.'
             },
             {
                 id: 10,
-                destination: '🇬🇧🇮🇪 Normativa & Documenti di Viaggio',
-                photo: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80',
-                fallbackPhoto: 'https://placehold.co/900x360/1E3A8A/93C5FD?text=Documenti+UK+e+Irlanda',
-                question: 'Per un cliente italiano che effettua un tour combinato tra Repubblica d’Irlanda (Dublino) e Irlanda del Nord (Belfast / Giant’s Causeway), quali documenti servono?',
+                destination: '🇬🇪🇦🇲🇦🇿 Caucaso • Consigli Operativi per Itinerari Combinati',
+                photo: 'https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=80',
+                fallbackPhoto: 'https://placehold.co/900x360/1D63B8/FFFFFF?text=Logistica+Caucaso',
+                question: 'Nell’organizzazione di un tour combinato nel Caucaso (Georgia, Armenia e Azerbaigian), quale aspetto logistico dei confini terrestri è fondamentale sapere?',
                 options: [
-                    'Passaporto in corso di validità e autorizzazione elettronica ETA UK obbligatoria',
-                    'È sufficiente la sola Carta d’Identità cartacea valida per l’espatrio',
-                    'Serve esclusivamente il visto cartaceo rilasciato dal Consolato di Dublino',
-                    'Non occorre alcun documento perché tutta l’isola d’Irlanda fa parte dell’area Schengen'
+                    'Il confine terrestre tra Armenia e Azerbaigian è chiuso: la Georgia funge da snodo per entrambi i Paesi',
+                    'Esiste un treno notturno diretto tra Yerevan e Baku operativo ogni giorno',
+                    'È necessario un unico visto Schengen valido per tutti e tre i Paesi',
+                    'Non esistono valichi terrestri tra Georgia e Armenia, si viaggia solo in traghetto'
                 ],
                 correctIndex: 0,
-                explanation: 'L’Irlanda del Nord fa parte del Regno Unito: per attraversare il confine dalla Repubblica d’Irlanda sono obbligatori il Passaporto e l’ETA UK.'
+                explanation: 'Il confine diretto tra Armenia e Azerbaigian è chiuso: per combinarli nello stesso itinerario si transita sempre via Georgia (Tbilisi).'
             }
         ];
 
-        const ADMIN_PIN = '1602';
-        const STORAGE_KEY = 'go4sea_uk_ireland_quiz_16feb_v1';
-        const CLOUD_CONFIG_KEY = 'go4sea_uk_ireland_cloud_url_v1';
+        const ADMIN_PIN = '2027';
+        const STORAGE_KEY = 'go4sea_silkroad_caucasus_quiz_v1';
+        const CLOUD_CONFIG_KEY = 'go4sea_silkroad_cloud_url_v1';
         const DEFAULT_FIREBASE_DB_URL = 'https://go4sea-quiz-uk-e-irlanda-default-rtdb.europe-west1.firebasedatabase.app';
-        const CLOUD_EVENT_NODE = 'uk_irlanda_16feb';
-        const QUESTION_TIME_SEC = 15;
+        const CLOUD_EVENT_NODE = 'viadellaseta_caucaso';
+        const QUESTION_TIME_SEC = 20;
 
         // Quiz Session State
         const quizState = {
@@ -998,7 +966,7 @@
                 cloudLeaderboardCache = cloudList;
                 if (badge) {
                     badge.textContent = '🟢 Live Cloud Attivo';
-                    badge.className = 'text-[10px] font-display font-bold px-2 py-0.5 rounded-full bg-celticGreen/20 text-celticGreen border border-celticGreen/40';
+                    badge.className = 'text-[10px] font-display font-bold px-2 py-0.5 rounded-full bg-emerald/20 text-emerald border border-emerald/40';
                 }
                 if (document.getElementById('screen-admin').classList.contains('active')) {
                     renderAdminDashboard();
@@ -1057,7 +1025,7 @@
             const dbUrl = getCloudDbUrl();
             const base = (loc.startsWith('http://') || loc.startsWith('https://'))
                 ? loc
-                : 'https://go4sea-uk-irlanda-16feb.netlify.app/';
+                : 'https://go4sea-viadellaseta-caucaso.netlify.app/';
             const params = new URLSearchParams();
             params.set('play', '1');
             if (dbUrl) params.set('db', dbUrl);
@@ -1078,13 +1046,13 @@
                     text: finalUrl,
                     width: 210,
                     height: 210,
-                    colorDark: '#061412',
+                    colorDark: '#06121E',
                     colorLight: '#FFFFFF',
                     correctLevel: QRCode.CorrectLevel.H
                 });
             } else {
                 const img = document.createElement('img');
-                img.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=061412&bgcolor=FFFFFF&data=${encodeURIComponent(finalUrl)}`;
+                img.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=06121E&bgcolor=FFFFFF&data=${encodeURIComponent(finalUrl)}`;
                 img.alt = 'QR Code Accesso Quiz Live';
                 img.className = 'w-48 h-48 sm:w-56 sm:h-56';
                 qrContainer.appendChild(img);
@@ -1118,28 +1086,28 @@
         }
 
         // ==========================================
-        // 100% PURE INSTRUMENTAL SCOTTISH & IRISH FUSION (NO VOCALS)
+        // 100% INSTRUMENTAL SILK ROAD & CAUCASUS MUSIC
         // ==========================================
         const bgAudio = {
-            el: document.getElementById('celticAudioPlayer'),
+            el: document.getElementById('silkroadAudioPlayer'),
             isMuted: false,
             isPlaying: false,
             queries: [
-                'Scottish Bagpipes Irish Fiddle Instrumental',
-                'Celtic Bagpipes Fiddle Jig Instrumental',
-                'Irish Jig Tin Whistle Bodhran Instrumental',
-                'Scottish Highland Bagpipes Instrumental'
+                'Duduk Armenia Instrumental Djivan Gasparyan',
+                'Silk Road Ensemble Instrumental Yo-Yo Ma',
+                'Armenian Duduk Instrumental',
+                'Kamancha Azerbaigian Instrumental'
             ],
             queryIndex: 0
         };
 
-        bgAudio.el.volume = 0.25;
+        bgAudio.el.volume = 0.24;
 
-        async function loadInstrumentalCelticTrack() {
+        async function loadInstrumentalSilkRoadTrack() {
             for (let attempt = 0; attempt < bgAudio.queries.length; attempt++) {
                 const q = bgAudio.queries[(bgAudio.queryIndex + attempt) % bgAudio.queries.length];
                 try {
-                    const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&media=music&entity=song&limit=20&country=GB`;
+                    const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&media=music&entity=song&limit=15&country=IT`;
                     const res = await fetch(url);
                     if (!res.ok) continue;
                     const data = await res.json();
@@ -1147,17 +1115,11 @@
                     const valid = results.find(item => {
                         if (!item.previewUrl) return false;
                         const text = `${item.trackName || ''} ${item.collectionName || ''} ${item.artistName || ''}`.toLowerCase();
-                        const hasVocalHints = [
-                            'vocal', 'sing', 'song', 'choir', 'chorus', 'feat.', 'ft.',
-                            'lyric', 'voice', 'ballad', 'chant', 'hymn', 'live'
-                        ].some(word => text.includes(word));
-                        if (hasVocalHints) return false;
-                        return text.includes('instrumental') || text.includes('jig') || text.includes('reel') || text.includes('pipe') || text.includes('fiddle');
-                    }) || results.find(item => {
-                        if (!item.previewUrl) return false;
-                        const text = `${item.trackName || ''} ${item.collectionName || ''}`.toLowerCase();
-                        return !text.includes('vocal') && !text.includes('sing') && !text.includes('choir') && !text.includes('feat.');
-                    });
+                        if (text.includes('vocal') || text.includes('feat.') || text.includes('remix') || text.includes('radio edit') || text.includes('live') || text.includes('sing') || text.includes('song')) {
+                            return false;
+                        }
+                        return true;
+                    }) || results.find(item => item.previewUrl);
 
                     if (valid) {
                         bgAudio.el.src = valid.previewUrl;
@@ -1180,7 +1142,7 @@
 
         bgAudio.el.addEventListener('ended', () => {
             bgAudio.queryIndex = (bgAudio.queryIndex + 1) % bgAudio.queries.length;
-            loadInstrumentalCelticTrack();
+            loadInstrumentalSilkRoadTrack();
         });
 
         function toggleAudio() {
@@ -1196,7 +1158,7 @@
                         })
                         .catch(() => {});
                 } else {
-                    loadInstrumentalCelticTrack();
+                    loadInstrumentalSilkRoadTrack();
                 }
             } else {
                 bgAudio.el.pause();
@@ -1212,11 +1174,11 @@
                 eq.classList.add('eq-playing');
                 label.textContent = 'ON';
                 label.classList.remove('text-slate-400');
-                label.classList.add('text-celticGreen');
+                label.classList.add('text-amberGold');
             } else {
                 eq.classList.remove('eq-playing');
                 label.textContent = 'OFF';
-                label.classList.remove('text-celticGreen');
+                label.classList.remove('text-amberGold');
                 label.classList.add('text-slate-400');
             }
         }
@@ -1232,14 +1194,14 @@
                             })
                             .catch(() => {});
                     } else {
-                        loadInstrumentalCelticTrack();
+                        loadInstrumentalSilkRoadTrack();
                     }
                 }
             }, { passive: true });
         });
 
         // Start instrumental background music, render QR Code & check URL params
-        loadInstrumentalCelticTrack();
+        loadInstrumentalSilkRoadTrack();
         window.addEventListener('DOMContentLoaded', () => {
             renderEventQrCode();
             refreshCloudLeaderboard(false);
@@ -1335,9 +1297,9 @@
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.dataset.isCorrect = optObj.isCorrect ? '1' : '0';
-                btn.className = 'answer-btn w-full text-left p-4 rounded-2xl bg-white/5 border border-emerald-400/25 flex items-center gap-3.5 text-sm sm:text-base font-medium text-white';
+                btn.className = 'answer-btn w-full text-left p-4 rounded-2xl bg-white/5 border border-sky-400/25 flex items-center gap-3.5 text-sm sm:text-base font-medium text-white';
                 btn.innerHTML = `
-                    <span class="w-8 h-8 rounded-xl bg-celticGreen/20 border border-celticGreen/45 text-emerald-200 font-display font-extrabold text-xs flex items-center justify-center shrink-0">
+                    <span class="w-8 h-8 rounded-xl bg-amberGold/20 border border-amberGold/45 text-amberGold font-display font-extrabold text-xs flex items-center justify-center shrink-0">
                         ${letters[idx]}
                     </span>
                     <span class="flex-1 leading-snug">${optObj.text}</span>
@@ -1357,7 +1319,7 @@
 
             timerText.textContent = QUESTION_TIME_SEC;
             timerBar.style.width = '100%';
-            timerBar.className = 'timer-bar-fill h-full bg-gradient-to-r from-celticGreen to-amberGold rounded-full';
+            timerBar.className = 'timer-bar-fill h-full bg-gradient-to-r from-amberGold to-turquoise rounded-full';
 
             quizState.timerInterval = setInterval(() => {
                 if (quizState.answeredCurrent) {
@@ -1418,8 +1380,8 @@
                 quizState.correctCount += 1;
 
                 document.getElementById('liveScoreDisplay').textContent = quizState.score.toLocaleString('it-IT');
-                feedbackBox.className = 'mt-5 rounded-2xl p-4 border border-celticGreen/50 bg-celticGreen/15 text-xs sm:text-sm leading-relaxed';
-                feedbackTitle.className = 'font-display font-extrabold uppercase tracking-wider mb-1 text-emerald-300';
+                feedbackBox.className = 'mt-5 rounded-2xl p-4 border border-emerald/50 bg-emerald/15 text-xs sm:text-sm leading-relaxed';
+                feedbackTitle.className = 'font-display font-extrabold uppercase tracking-wider mb-1 text-emerald';
                 feedbackTitle.textContent = `✅ Risposta Esatta! +${pointsEarned} punti`;
             } else {
                 feedbackBox.className = 'mt-5 rounded-2xl p-4 border border-red-400/50 bg-red-500/15 text-xs sm:text-sm leading-relaxed';
@@ -1586,7 +1548,7 @@
                             <div class="text-3xl mb-1">${slot.medal}</div>
                             <div class="text-[10px] font-display font-extrabold uppercase tracking-widest text-amber-200 mb-1">${slot.label}</div>
                             <div class="font-display font-black text-sm sm:text-base text-white truncate">${escapeHtml(p.agentName)}</div>
-                            <div class="text-[11px] font-semibold text-celticGreen truncate">${escapeHtml(p.agencyName)}</div>
+                            <div class="text-[11px] font-semibold text-amberGold truncate">${escapeHtml(p.agencyName)}</div>
                             ${p.agencyCity ? `<div class="text-[10px] text-slate-300 truncate">${escapeHtml(p.agencyCity)}</div>` : ''}
                             <div class="mt-2.5 pt-2 border-t border-white/15">
                                 <span class="font-display font-black text-lg text-white">${p.score.toLocaleString('it-IT')}</span>
@@ -1647,7 +1609,7 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.download = 'GO4SEA_Classifica_Quiz_16Feb_UK_Irlanda.csv';
+            link.download = 'GO4SEA_Classifica_Quiz_ViaDellaSeta_Caucaso.csv';
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
@@ -1658,10 +1620,10 @@
         // Seed Demo Agencies for Room Testing
         function seedDemoParticipants() {
             const demos = [
-                { id: 'demo_1', agentName: 'Elena Marchetti', agencyName: 'Highlands Viaggi', agencyCity: 'Milano', score: 8920, correctCount: 9, totalQuestions: 10, totalTimeSec: 52.4, timestamp: '11:15' },
-                { id: 'demo_2', agentName: 'Davide Conti', agencyName: 'Celtic Star Tour', agencyCity: 'Roma', score: 8310, correctCount: 9, totalQuestions: 10, totalTimeSec: 69.8, timestamp: '11:16' },
-                { id: 'demo_3', agentName: 'Chiara Bellini', agencyName: 'Emerald Isle Travel', agencyCity: 'Bari', score: 7490, correctCount: 8, totalQuestions: 10, totalTimeSec: 74.1, timestamp: '11:17' },
-                { id: 'demo_4', agentName: 'Lorenzo Greco', agencyName: 'Britannia Viaggi', agencyCity: 'Torino', score: 6250, correctCount: 7, totalQuestions: 10, totalTimeSec: 88.5, timestamp: '11:18' }
+                { id: 'demo_1', agentName: 'Elena Marchetti', agencyName: 'Silk Road Viaggi', agencyCity: 'Milano', score: 8920, correctCount: 9, totalQuestions: 10, totalTimeSec: 52.4, timestamp: '11:15' },
+                { id: 'demo_2', agentName: 'Davide Conti', agencyName: 'Orizzonte Caucaso Tour', agencyCity: 'Roma', score: 8310, correctCount: 9, totalQuestions: 10, totalTimeSec: 69.8, timestamp: '11:16' },
+                { id: 'demo_3', agentName: 'Chiara Bellini', agencyName: 'Samarcanda Travel', agencyCity: 'Bari', score: 7490, correctCount: 8, totalQuestions: 10, totalTimeSec: 74.1, timestamp: '11:17' },
+                { id: 'demo_4', agentName: 'Lorenzo Greco', agencyName: 'Carovana Viaggi', agencyCity: 'Torino', score: 6250, correctCount: 7, totalQuestions: 10, totalTimeSec: 88.5, timestamp: '11:18' }
             ];
 
             const current = getLeaderboard();
